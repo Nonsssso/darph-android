@@ -4,7 +4,7 @@
 
 <p align="center">A little 3D friend who lives on your phone's screen. Developed by @nonsssso.</p>
 
-<p align="center"><a href="https://github.com/Nonsssso/darph-android/releases/latest/download/Darph.apk"><b>⬇ Download Darph (APK)</b></a><br>
+<p align="center"><a href="https://github.com/Nonsssso/darph-android/raw/main/Darph.apk"><b>⬇ Download Darph (APK)</b></a><br>
 <sub>Always the newest version · Android 9 or newer</sub></p>
 
 ---
