@@ -9,26 +9,26 @@
 
 ---
 
-Darph walks along the top of your screen, over whatever app you're in, and on your lock screen too. He reacts to
-what your phone is doing, and keeps himself busy when nothing is happening.
+Darph lives up at the top of your screen, on two levels, over whatever app you're in, and on your lock screen too. He
+reacts to what your phone is doing, and keeps himself busy when nothing is happening.
 
 | On your phone | Darph |
 | --- | --- |
 | Tap him | laughs |
-| Pick him up and throw him | flies, bounces, gets dizzy; dropped low, he floats back up with balloons |
+| Pick him up and throw him | flies, bounces, gets dizzy; dropped low, he climbs back up by web line or floats up with balloons |
 | Shake the phone | gets tossed into the air |
 | Battery low, then the charger goes in | lies down and sulks, then celebrates |
 | Music playing | headphones on and jams, or dances |
 | Volume all the way up | covers his ears |
 | A phone call | gets his phone out until it ends |
 | Do Not Disturb, or the phone face down | naps |
-| Aeroplane mode | throws a paper plane that glides across the screen |
+| Aeroplane mode | throws a paper plane that glides from one end of the screen to the other, down towards the bottom |
 | Torch on | poses for a photo |
 | Wi-Fi drops | looks around and shrugs |
 | An hour on the phone | jumping jacks or push-ups: time for a break |
-| Left alone | walks, sits, dances, plays football, rides his bike and skateboard, skips rope, plays guitar, naps |
+| Left alone | walks, sits, dances, plays football, rides his bike and skateboard from end to end, skips rope, plays guitar, hops between his two levels |
 
-He wears a different outfit each day of the week, with new colours at midnight and noon.
+He wears a different outfit each day of the week, in bright colours that change at midnight and noon.
 
 ## Install
 
@@ -43,8 +43,8 @@ He wears a different outfit each day of the week, with new colours at midnight a
 If Android won't let you switch on *Display over other apps*: open *App info*, tap the menu at the top right, choose
 *Allow restricted settings*, and try again.
 
-In the app you can change his size, pick his outfit, have him walk along the bottom instead of the top, choose
-**Smooth** or **Battery saver**, and try every reaction and move.
+In the app you can change his size, pick his outfit, choose **Smooth** or **Battery saver**, and try every reaction
+and move.
 
 ## Updates
 
