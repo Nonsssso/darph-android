@@ -9,24 +9,23 @@
 
 ---
 
-Darph lives up at the top of your screen, on two levels, over whatever app you're in, and on your lock screen too. He
-reacts to what your phone is doing, and keeps himself busy when nothing is happening.
+Darph lives on two levels of your screen, over whatever app you're in, and on your lock screen too. He reacts to what
+your phone is doing, and keeps himself busy when nothing is happening.
 
 | On your phone | Darph |
 | --- | --- |
 | Tap him | laughs |
-| Pick him up and throw him | flies, bounces, gets dizzy; dropped low, he climbs back up by web line or floats up with balloons |
+| Pick him up and throw him | flies, bounces, gets dizzy, and stays on whichever level he lands on |
 | Shake the phone | gets tossed into the air |
 | Battery low, then the charger goes in | lies down and sulks, then celebrates |
 | Music playing | headphones on and jams, or dances |
 | Volume all the way up | covers his ears |
 | A phone call | gets his phone out until it ends |
 | Do Not Disturb, or the phone face down | naps |
-| Aeroplane mode | throws a paper plane that glides from one end of the screen to the other, down towards the bottom |
+| Aeroplane mode | throws a paper plane that glides from side to side, down to the bottom of the screen |
 | Torch on | poses for a photo |
 | Wi-Fi drops | looks around and shrugs |
-| An hour on the phone | jumping jacks or push-ups: time for a break |
-| Left alone | walks, sits, dances, plays football, rides his bike and skateboard from end to end, skips rope, plays guitar, hops between his two levels |
+| Left alone | walks, sits, dances, plays football, rides his bike and skateboard from end to end, skips rope, boxes, does jumping jacks and push-ups, plays guitar, and goes between his levels by parachute, web, jetpack or balloons |
 
 He wears a different outfit each day of the week, in bright colours that change at midnight and noon.
 
