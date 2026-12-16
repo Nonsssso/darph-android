@@ -15,7 +15,7 @@ your phone is doing, and keeps himself busy when nothing is happening.
 | On your phone | Darph |
 | --- | --- |
 | Tap him | laughs |
-| Pick him up and throw him | flies, bounces, gets dizzy, and stays on whichever level he lands on |
+| Pick him up and throw him | flies, bounces, gets dizzy, and goes back to his spot within a minute or so |
 | Shake the phone | gets tossed into the air |
 | Battery low, then the charger goes in | lies down and sulks, then celebrates |
 | Music playing | headphones on and jams, or dances |
@@ -42,8 +42,8 @@ He wears a different outfit each day of the week, in bright colours that change 
 If Android won't let you switch on *Display over other apps*: open *App info*, tap the menu at the top right, choose
 *Allow restricted settings*, and try again.
 
-In the app you can change his size, pick his outfit, choose **Smooth** or **Battery saver**, and try every reaction
-and move.
+In the app you can change his size, pick his outfit, choose whether he stays at the top or the bottom of the screen,
+choose **Smooth** or **Battery saver**, and try every reaction and move.
 
 ## Updates
 
