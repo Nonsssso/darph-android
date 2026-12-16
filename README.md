@@ -25,7 +25,7 @@ your phone is doing, and keeps himself busy when nothing is happening.
 | Aeroplane mode | throws a paper plane that glides from side to side, down to the bottom of the screen |
 | Torch on | poses for a photo |
 | Wi-Fi drops | looks around and shrugs |
-| Left alone | walks, sits, dances, plays football, rides his bike and skateboard from end to end, skips rope, boxes, does jumping jacks and push-ups, plays guitar, and goes between his levels by parachute, web, jetpack or balloons |
+| Left alone | walks, sits, dances, plays football, rides his bike and skateboard from end to end, skips rope, boxes, does jumping jacks and push-ups, plays guitar, and goes between his levels by parachute, jetpack or balloons |
 
 He wears a different outfit each day of the week, in bright colours that change at midnight and noon.
 
